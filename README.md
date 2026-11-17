@@ -19,9 +19,9 @@
 ---
 
 > [!NOTE]
-> 📢 **Android 平台维护公告 / Android Maintenance Notice**  
-> 我们的安卓平台正在维护中，请密切关注 Discord 频道消息，或者暂时使用[旧版本安卓服务器](https://github.com/yemoyu123/Bd2_Client/tree/main)。  
-> *The Android platform is currently under maintenance. Please stay tuned to our Discord channel announcements or temporarily connect to the legacy Android server.*
+> 📢 **关于 Android 平台公告 / Announcement on Android Platform**  
+> 安卓平台已经正式公开并支持游玩了，欢迎体验新BD2服务器[NewBD2](https://github.com/BrownDust2CN/NEWBD2Client/releases)。  
+> *The Android platform has officially been released and supports gameplay. Welcome to experience the new BD2 server*
 
 ---
 
